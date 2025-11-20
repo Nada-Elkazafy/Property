@@ -310,8 +310,9 @@
   gap: 20px;
   justify-content: center;
   align-items: center;
-  display: flex;
-  height: 600px;
+  
+  padding: 50px;
+  flex-wrap: wrap;
 }
 .section4 .between{
   margin-top: 70px;
@@ -467,11 +468,12 @@
 
 .section8{
     background-color: rgb(185, 185, 185);
+    flex-wrap: wrap;
     
 }
 .section8 .part p{
   color: gray;
-  border-bottom:1px solid gray  ;
+  border-bottom:1px solid gray ;
 
 }
 
